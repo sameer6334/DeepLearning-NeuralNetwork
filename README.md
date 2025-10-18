@@ -33,19 +33,9 @@ Before starting this project, I explored the following:
 - **Confusion Matrix**
 
 ## 📈 Results
-- Model achieved [add your accuracy]% test accuracy
+- Model achieved almost 98% test accuracy
 - Confusion matrix visualized to understand prediction distribution
 - Predictions can be tested on new handwritten digit images
 
-## 📝 Usage
-```python
-# Load trained model
-from tensorflow.keras.models import load_model
-model = load_model("mnist_nn_model.h5")
 
-# Predict a single image
-import numpy as np
-prediction = model.predict(np.expand_dims(test_image, axis=0))
-predicted_digit = np.argmax(prediction)
-print("Predicted Digit:", predicted_digit)
 
